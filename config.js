@@ -12,7 +12,7 @@ window.SITE_CONFIG = {
   // Keep this true while the form requires Google sign-in, because Google
   // does not allow its sign-in page inside another website.
   // false: the form is shown directly on the Join page.
-  GOOGLE_FORM_SIGN_IN: true,
+  GOOGLE_FORM_SIGN_IN: false,
 
   // Contact Us Google Form link (a second, short form: name, email, message).
   CONTACT_FORM_URL: "",

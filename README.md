@@ -16,7 +16,7 @@ Website for San Antonio Region Cyber Tech Women (SARCTW), hosted free on GitHub 
 Open `config.js`. Every page reads its links from there.
 
 - `GOOGLE_FORM_URL` is the published membership form link (see setup below).
-- `GOOGLE_FORM_SIGN_IN` is `true`, so the Join page opens the form in a new tab. Keep it `true` while the form requires Google sign-in.
+- `GOOGLE_FORM_SIGN_IN` is `false`, so the form shows on the Join page and any email address works. Set it to `true` before turning on Google sign-in in the form.
 - `CONTACT_FORM_URL` is an optional second Google Form for the Contact page.
 - `CONTACT_EMAIL` is set to sarctw@gmail.com.
 - `SPONSOR_CONTACT_EMAIL` is the email for sponsorship inquiries. If empty, `CONTACT_EMAIL` is used.
