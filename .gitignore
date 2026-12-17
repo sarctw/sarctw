@@ -1,0 +1,10 @@
+# One-time Google Apps Script for the membership form. Kept out of the website repository.
+setup/
+
+# System files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Private notes with Google Form edit and Sheet links. Never upload.
+*.txt

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; frame-src https://docs.google.com; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Become a Member | SARCTW</title>
+  <meta name="description" content="Join San Antonio Region Cyber Tech Women (SARCTW).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <script src="config.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand" aria-label="SARCTW home">
+        <img class="brand-logo" src="images/logo.png" alt="" width="44" height="44">
+        <span class="brand-text">SARCTW</span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="mission.html">Mission</a>
+        <a href="about.html">About Us</a>
+        <a href="sponsors.html">Sponsors</a>
+        <a href="contact.html">Contact</a>
+        <a href="join.html" aria-current="page">Join</a>
+        <a href="donate.html" class="btn btn-small">Donate</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero page-hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Membership</p>
+        <h1>Join the SARCTW community.</h1>
+        <p class="lead">
+          Membership is open to women, students and allies across the San Antonio region who
+          share our mission to grow and support women in cybersecurity and technology.
+        </p>
+        <div class="hero-actions">
+          <a href="#register" class="btn btn-light">Go to the Registration Form</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFITS -->
+    <section class="section">
+      <div class="container">
+        <h2>Member Benefits</h2>
+        <div class="cards">
+          <article class="card">
+            <div class="icon" aria-hidden="true">&#129309;</div>
+            <h3>Networking</h3>
+            <p>Invitations to meetups and events with women across industry, government, military and academia.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">&#127891;</div>
+            <h3>Mentorship</h3>
+            <p>The chance to find a mentor, or to become one for students and early-career women.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">&#128736;&#65039;</div>
+            <h3>Workshops</h3>
+            <p>Hands-on cybersecurity, certification prep and career development sessions.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">&#128227;</div>
+            <h3>Opportunities</h3>
+            <p>News about jobs, scholarships, conferences, and speaking and volunteer opportunities.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHO CAN JOIN -->
+    <section class="section alt">
+      <div class="container narrow">
+        <h2>Who Can Join</h2>
+        <ul class="check-list">
+          <li>Women working in or moving into cybersecurity and technology</li>
+          <li>High school and college students interested in computing</li>
+          <li>Service members, veterans and military spouses</li>
+          <li>Educators, employers and allies who support our mission</li>
+        </ul>
+        <p><strong>Members must be 16 or older.</strong></p>
+        <p class="muted">Membership is currently free.</p>
+      </div>
+    </section>
+
+    <!-- REGISTRATION FORM -->
+    <section id="register" class="section">
+      <div class="container narrow">
+        <h2>Membership Registration</h2>
+        <p>Fill out the form below and we will welcome you to the community.</p>
+        <div id="form-area" class="form-area">
+          <!-- Shown until GOOGLE_FORM_URL is set in config.js. Then the real Google Form replaces it. -->
+          <div class="form-preview">
+            <p class="form-preview-note">
+              <strong>Preview of the membership application.</strong>
+              Registration opens when the online form is connected. All questions are required.
+            </p>
+            <form class="member-form" aria-label="SARCTW membership application preview">
+              <fieldset disabled>
+                <legend class="visually-hidden">Membership application</legend>
+            <div class="field">
+              <label for="m-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+              <input id="m-name" name="m-name" type="text" required maxlength="100" autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="m-email">Email <span class="req" aria-hidden="true">*</span></label>
+              <input id="m-email" name="m-email" type="email" required maxlength="254" autocomplete="email">
+            </div>
+            <div class="field">
+              <label for="m-phone">Phone Number <span class="req" aria-hidden="true">*</span></label>
+              <input id="m-phone" name="m-phone" type="tel" required maxlength="20" autocomplete="tel">
+            </div>
+                <div class="field">
+                  <span class="label">Are you 16 or older? <span class="req" aria-hidden="true">*</span></span>
+                  <div class="radio-row">
+                    <label><input type="radio" name="m-age16" value="Yes" required> Yes</label>
+                    <label><input type="radio" name="m-age16" value="No"> No</label>
+                  </div>
+                </div>
+            <div class="field">
+              <label for="m-heard">How did you hear about us? <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="m-heard" name="m-heard" rows="3" maxlength="1000" required></textarea>
+            </div>
+            <div class="field">
+              <label for="m-help">What would you like to help out with? <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="m-help" name="m-help" rows="3" maxlength="1000" required></textarea>
+            </div>
+            <div class="field">
+              <label for="m-start">When would you like to start? <span class="req" aria-hidden="true">*</span></label>
+              <input id="m-start" name="m-start" type="text" required maxlength="200">
+            </div>
+            <div class="field">
+              <label for="m-ideas">Do you have any new ideas? <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="m-ideas" name="m-ideas" rows="3" maxlength="1000" required></textarea>
+            </div>
+                <button type="button" class="btn">Submit Application</button>
+              </fieldset>
+            </form>
+          </div>
+        </div>
+        <p class="muted mt-md">
+          SARCTW uses the information you submit only to manage your membership and contact you
+          about SARCTW activities. Applications are sent to sarctw@gmail.com.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <img class="footer-logo" src="images/logo.png" alt="SARCTW logo" width="72" height="72" loading="lazy">
+      <p><strong>San Antonio Region Cyber Tech Women (SARCTW)</strong></p>
+      <p>Affiliated with NCWIT &middot; Aspirations in Computing (AiC)</p>
+      <p class="footer-links">
+        <a href="index.html">Home</a> &middot;
+        <a href="mission.html">Mission</a> &middot;
+        <a href="about.html">About Us</a> &middot;
+        <a href="sponsors.html">Sponsors</a> &middot;
+        <a href="contact.html">Contact</a> &middot;
+        <a href="join.html">Join</a> &middot;
+        <a href="donate.html">Donate</a> &middot;
+        <a data-linkedin href="https://www.linkedin.com/groups/4973062/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </p>
+      <p class="muted">&copy; <span id="year"></span> SARCTW. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
