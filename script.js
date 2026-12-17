@@ -125,7 +125,21 @@
   var memberArea = document.getElementById("form-area");
   var memberForm = parseGoogleForm(cfg.GOOGLE_FORM_URL);
   if (memberArea && memberForm) {
-    embedForm(memberArea, memberForm, "SARCTW membership application form");
+    if (cfg.GOOGLE_FORM_SIGN_IN === true) {
+      var help = ["Don't have a Google account? "];
+      if (contactEmail) {
+        help.push("Email ", el("a", { href: "mailto:" + contactEmail, text: contactEmail }), " and we'll help you apply.");
+      } else {
+        help.push("Message us through our ", externalLink(LINKEDIN, "LinkedIn group"), ".");
+      }
+      replaceContent(memberArea, [el("div", { className: "notice" }, [
+        el("p", { text: "The application opens in a new tab on Google Forms. You may be asked to sign in with a Google account, which helps us keep out spam." }),
+        externalLink(memberForm.origin + memberForm.pathname, "Open the Membership Application", "btn"),
+        el("p", { className: "mt-sm" }, help)
+      ])]);
+    } else {
+      embedForm(memberArea, memberForm, "SARCTW membership application form");
+    }
   }
 
   // Contact form

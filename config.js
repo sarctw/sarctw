@@ -8,6 +8,12 @@ window.SITE_CONFIG = {
   // Never paste a link ending in /edit: that would let anyone edit the form.
   GOOGLE_FORM_URL: "https://docs.google.com/forms/d/e/1FAIpQLSfTfklVwUrUQVa3kS9bhPgOH4w7Hxi2MJr_muap3UKqUdyNuA/viewform",
 
+  // true: the Join page shows a button that opens the form in a new tab.
+  // Keep this true while the form requires Google sign-in, because Google
+  // does not allow its sign-in page inside another website.
+  // false: the form is shown directly on the Join page.
+  GOOGLE_FORM_SIGN_IN: true,
+
   // Contact Us Google Form link (a second, short form: name, email, message).
   CONTACT_FORM_URL: "",
 
